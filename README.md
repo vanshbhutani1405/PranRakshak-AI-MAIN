@@ -22,6 +22,7 @@ Hospitals today rely heavily on manual observation, fragmented systems, and dela
 ---
 
 # 💡 The Solution — PranRakshak AI
+**Demo Video** : https://youtu.be/fSbjZsj-I0Q
 
 **PranRakshak AI** is an intelligent hospital command center designed to detect life-threatening risks early, prioritize critical patients, and support clinical decision-making using artificial intelligence.
 
